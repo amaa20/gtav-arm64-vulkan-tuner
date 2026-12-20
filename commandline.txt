@@ -1,0 +1,1 @@
+-DX11 -windowed -width 1280 -height 720 -ignoreDifferentVideoCard -notablet -vsync 0 -frameLimit 30
